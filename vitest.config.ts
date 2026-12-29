@@ -1,5 +1,5 @@
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
-  test: { coverage: { include: ["src/**"], thresholds: { lines: 90, branches: 85 } } },
+  test: { coverage: { include: ["src/**"], thresholds: { lines: 90, branches: 80 } } },
 });

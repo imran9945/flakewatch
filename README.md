@@ -46,7 +46,7 @@ This repository [watches its own tests](https://github.com/imran9945/flakewatch/
 
 ## Use it anywhere else
 
-You need Node 22 or newer. The built file has no dependencies.
+You need Node 22 or newer. The built file runs on its own, with nothing to install.
 
 ```
 git clone https://github.com/imran9945/flakewatch.git
