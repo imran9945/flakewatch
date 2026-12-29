@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="1" skipped="1" tests="6" time="0.024" timestamp="2026-12-29T23:44:14.227726+05:00" hostname="ci"><testcase classname="test_sample.TestCart" name="test_total" time="0.000" /><testcase classname="test_sample.TestCart" name="test_discount" time="0.000"><failure message="AssertionError: discount &lt;not&gt; applied&#10;assert 90 == 100">self = &lt;test_sample.TestCart object at 0x7fe4e29eb890&gt;
+
+&gt;   def test_discount(self): assert 90 == 100, "discount &lt;not&gt; applied"
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: discount &lt;not&gt; applied
+E   assert 90 == 100
+
+test_sample.py:4: AssertionError</failure></testcase><testcase classname="test_sample" name="test_later" time="0.000"><skipped type="pytest.skip" message="later">/tmp/fx/test_sample.py:5: later</skipped></testcase><testcase classname="test_sample" name="test_needs_db" time="0.000"><error message="failed on setup with &quot;RuntimeError: no database&quot;">@pytest.fixture
+&gt;   def broken(): raise RuntimeError("no database")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   RuntimeError: no database
+
+test_sample.py:8: RuntimeError</error></testcase><testcase classname="test_sample" name="test_each[1]" time="0.000" /><testcase classname="test_sample" name="test_each[2]" time="0.000" /></testsuite></testsuites>

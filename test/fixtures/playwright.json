@@ -1,0 +1,346 @@
+{
+ "config": {
+  "version": "1.66.1"
+ },
+ "suites": [
+  {
+   "title": "sample.spec.ts",
+   "file": "sample.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [],
+   "suites": [
+    {
+     "title": "cart",
+     "file": "sample.spec.ts",
+     "line": 2,
+     "column": 6,
+     "specs": [
+      {
+       "title": "adds an item",
+       "ok": true,
+       "tags": [],
+       "tests": [
+        {
+         "timeout": 30000,
+         "annotations": [],
+         "expectedStatus": "passed",
+         "projectId": "chromium",
+         "projectName": "chromium",
+         "results": [
+          {
+           "workerIndex": 0,
+           "parallelIndex": 0,
+           "status": "passed",
+           "duration": 5,
+           "errors": [],
+           "stdout": [],
+           "stderr": [],
+           "retry": 0,
+           "startTime": "2026-12-29T18:44:15.684Z",
+           "annotations": [],
+           "attachments": []
+          }
+         ],
+         "status": "expected"
+        }
+       ],
+       "id": "b92766bcf73bd5c029a8-e87f20ce4fb8c0cdcd7a",
+       "file": "sample.spec.ts",
+       "line": 3,
+       "column": 3
+      },
+      {
+       "title": "flaky one",
+       "ok": true,
+       "tags": [],
+       "tests": [
+        {
+         "timeout": 30000,
+         "annotations": [],
+         "expectedStatus": "passed",
+         "projectId": "chromium",
+         "projectName": "chromium",
+         "results": [
+          {
+           "workerIndex": 0,
+           "parallelIndex": 0,
+           "status": "failed",
+           "duration": 6,
+           "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at /repo/sample.spec.ts:4:56",
+            "location": {
+             "file": "/repo/sample.spec.ts",
+             "column": 56,
+             "line": 4
+            },
+            "snippet": " \u001b[90m 2 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m\"cart\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 3 |\u001b[39m   test(\u001b[32m\"adds an item\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[35m1\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 4 |\u001b[39m   test(\u001b[32m\"flaky one\"\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m { expect(info\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 5 |\u001b[39m   test(\u001b[32m\"always fails\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[32m\"a\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m\"b\"\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 6 |\u001b[39m   test\u001b[33m.\u001b[39mskip(\u001b[32m\"not yet\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m"
+           },
+           "errors": [
+            {
+             "location": {
+              "file": "/repo/sample.spec.ts",
+              "column": 56,
+              "line": 4
+             },
+             "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  2 | test.describe(\"cart\", () => {\n  3 |   test(\"adds an item\", () => { expect(1).toBe(1); });\n> 4 |   test(\"flaky one\", ({}, info) => { expect(info.retry).toBe(1); });\n    |                                                        ^\n  5 |   test(\"always fails\", () => { expect(\"a\").toBe(\"b\"); });\n  6 |   test.skip(\"not yet\", () => {});\n  7 | });\n    at /repo/sample.spec.ts:4:56"
+            }
+           ],
+           "stdout": [],
+           "stderr": [],
+           "retry": 0,
+           "startTime": "2026-12-29T18:44:15.714Z",
+           "annotations": [],
+           "attachments": [
+            {
+             "name": "error-context",
+             "contentType": "text/markdown",
+             "path": "/repo/test-results/sample-cart-flaky-one-chromium/error-context.md"
+            }
+           ],
+           "errorLocation": {
+            "file": "/repo/sample.spec.ts",
+            "column": 56,
+            "line": 4
+           }
+          },
+          {
+           "workerIndex": 1,
+           "parallelIndex": 0,
+           "status": "passed",
+           "duration": 5,
+           "errors": [],
+           "stdout": [],
+           "stderr": [],
+           "retry": 1,
+           "startTime": "2026-12-29T18:44:16.039Z",
+           "annotations": [],
+           "attachments": []
+          }
+         ],
+         "status": "flaky"
+        }
+       ],
+       "id": "b92766bcf73bd5c029a8-d1a76ee801eec2d3f1a3",
+       "file": "sample.spec.ts",
+       "line": 4,
+       "column": 3
+      },
+      {
+       "title": "always fails",
+       "ok": false,
+       "tags": [],
+       "tests": [
+        {
+         "timeout": 30000,
+         "annotations": [],
+         "expectedStatus": "passed",
+         "projectId": "chromium",
+         "projectName": "chromium",
+         "results": [
+          {
+           "workerIndex": 1,
+           "parallelIndex": 0,
+           "status": "failed",
+           "duration": 4,
+           "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n    at /repo/sample.spec.ts:5:44",
+            "location": {
+             "file": "/repo/sample.spec.ts",
+             "column": 44,
+             "line": 5
+            },
+            "snippet": " \u001b[90m 3 |\u001b[39m   test(\u001b[32m\"adds an item\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[35m1\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 4 |\u001b[39m   test(\u001b[32m\"flaky one\"\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m { expect(info\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   test(\u001b[32m\"always fails\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[32m\"a\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m\"b\"\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   test\u001b[33m.\u001b[39mskip(\u001b[32m\"not yet\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m"
+           },
+           "errors": [
+            {
+             "location": {
+              "file": "/repo/sample.spec.ts",
+              "column": 44,
+              "line": 5
+             },
+             "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n\n  3 |   test(\"adds an item\", () => { expect(1).toBe(1); });\n  4 |   test(\"flaky one\", ({}, info) => { expect(info.retry).toBe(1); });\n> 5 |   test(\"always fails\", () => { expect(\"a\").toBe(\"b\"); });\n    |                                            ^\n  6 |   test.skip(\"not yet\", () => {});\n  7 | });\n  8 |\n    at /repo/sample.spec.ts:5:44"
+            }
+           ],
+           "stdout": [],
+           "stderr": [],
+           "retry": 0,
+           "startTime": "2026-12-29T18:44:16.083Z",
+           "annotations": [],
+           "attachments": [
+            {
+             "name": "error-context",
+             "contentType": "text/markdown",
+             "path": "/repo/test-results/sample-cart-always-fails-chromium/error-context.md"
+            }
+           ],
+           "errorLocation": {
+            "file": "/repo/sample.spec.ts",
+            "column": 44,
+            "line": 5
+           }
+          },
+          {
+           "workerIndex": 2,
+           "parallelIndex": 0,
+           "status": "failed",
+           "duration": 7,
+           "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n    at /repo/sample.spec.ts:5:44",
+            "location": {
+             "file": "/repo/sample.spec.ts",
+             "column": 44,
+             "line": 5
+            },
+            "snippet": " \u001b[90m 3 |\u001b[39m   test(\u001b[32m\"adds an item\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[35m1\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 4 |\u001b[39m   test(\u001b[32m\"flaky one\"\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m { expect(info\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   test(\u001b[32m\"always fails\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[32m\"a\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m\"b\"\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   test\u001b[33m.\u001b[39mskip(\u001b[32m\"not yet\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m"
+           },
+           "errors": [
+            {
+             "location": {
+              "file": "/repo/sample.spec.ts",
+              "column": 44,
+              "line": 5
+             },
+             "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n\n  3 |   test(\"adds an item\", () => { expect(1).toBe(1); });\n  4 |   test(\"flaky one\", ({}, info) => { expect(info.retry).toBe(1); });\n> 5 |   test(\"always fails\", () => { expect(\"a\").toBe(\"b\"); });\n    |                                            ^\n  6 |   test.skip(\"not yet\", () => {});\n  7 | });\n  8 |\n    at /repo/sample.spec.ts:5:44"
+            }
+           ],
+           "stdout": [],
+           "stderr": [],
+           "retry": 1,
+           "startTime": "2026-12-29T18:44:16.404Z",
+           "annotations": [],
+           "attachments": [
+            {
+             "name": "error-context",
+             "contentType": "text/markdown",
+             "path": "/repo/test-results/sample-cart-always-fails-chromium-retry1/error-context.md"
+            }
+           ],
+           "errorLocation": {
+            "file": "/repo/sample.spec.ts",
+            "column": 44,
+            "line": 5
+           }
+          },
+          {
+           "workerIndex": 3,
+           "parallelIndex": 0,
+           "status": "failed",
+           "duration": 7,
+           "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n    at /repo/sample.spec.ts:5:44",
+            "location": {
+             "file": "/repo/sample.spec.ts",
+             "column": 44,
+             "line": 5
+            },
+            "snippet": " \u001b[90m 3 |\u001b[39m   test(\u001b[32m\"adds an item\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[35m1\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 4 |\u001b[39m   test(\u001b[32m\"flaky one\"\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m { expect(info\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m   test(\u001b[32m\"always fails\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m { expect(\u001b[32m\"a\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m\"b\"\u001b[39m)\u001b[33m;\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m   test\u001b[33m.\u001b[39mskip(\u001b[32m\"not yet\"\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m"
+           },
+           "errors": [
+            {
+             "location": {
+              "file": "/repo/sample.spec.ts",
+              "column": 44,
+              "line": 5
+             },
+             "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"b\"\u001b[39m\nReceived: \u001b[31m\"a\"\u001b[39m\n\n  3 |   test(\"adds an item\", () => { expect(1).toBe(1); });\n  4 |   test(\"flaky one\", ({}, info) => { expect(info.retry).toBe(1); });\n> 5 |   test(\"always fails\", () => { expect(\"a\").toBe(\"b\"); });\n    |                                            ^\n  6 |   test.skip(\"not yet\", () => {});\n  7 | });\n  8 |\n    at /repo/sample.spec.ts:5:44"
+            }
+           ],
+           "stdout": [],
+           "stderr": [],
+           "retry": 2,
+           "startTime": "2026-12-29T18:44:16.843Z",
+           "annotations": [],
+           "attachments": [
+            {
+             "name": "error-context",
+             "contentType": "text/markdown",
+             "path": "/repo/test-results/sample-cart-always-fails-chromium-retry2/error-context.md"
+            }
+           ],
+           "errorLocation": {
+            "file": "/repo/sample.spec.ts",
+            "column": 44,
+            "line": 5
+           }
+          }
+         ],
+         "status": "unexpected"
+        }
+       ],
+       "id": "b92766bcf73bd5c029a8-d4248f44a4d3d7a860f4",
+       "file": "sample.spec.ts",
+       "line": 5,
+       "column": 3
+      },
+      {
+       "title": "not yet",
+       "ok": true,
+       "tags": [],
+       "tests": [
+        {
+         "timeout": 30000,
+         "annotations": [
+          {
+           "type": "skip",
+           "location": {
+            "file": "/repo/sample.spec.ts",
+            "line": 6,
+            "column": 8
+           }
+          }
+         ],
+         "expectedStatus": "skipped",
+         "projectId": "chromium",
+         "projectName": "chromium",
+         "results": [
+          {
+           "workerIndex": -1,
+           "parallelIndex": -1,
+           "status": "skipped",
+           "duration": 0,
+           "errors": [],
+           "stdout": [],
+           "stderr": [],
+           "retry": 0,
+           "startTime": "2026-12-29T18:44:16.886Z",
+           "annotations": [
+            {
+             "type": "skip",
+             "location": {
+              "file": "/repo/sample.spec.ts",
+              "line": 6,
+              "column": 8
+             }
+            }
+           ],
+           "attachments": []
+          }
+         ],
+         "status": "skipped"
+        }
+       ],
+       "id": "b92766bcf73bd5c029a8-0f5153dbab042d47acdf",
+       "file": "sample.spec.ts",
+       "line": 6,
+       "column": 8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "startTime": "2026-12-29T18:44:15.283Z",
+  "duration": 1615.5569999999998,
+  "expected": 1,
+  "skipped": 1,
+  "unexpected": 1,
+  "flaky": 1
+ }
+}

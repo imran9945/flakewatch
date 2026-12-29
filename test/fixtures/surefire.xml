@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shop.CartTest" tests="3" failures="1" time="1.2">
+  <testcase name="recovers" classname="com.shop.CartTest" time="0.5">
+    <flakyFailure message="expected 3 but was 2" type="AssertionError">trace</flakyFailure>
+  </testcase>
+  <testcase name="neverPasses" classname="com.shop.CartTest" time="1,234.5">
+    <failure message="boom" type="AssertionError">trace</failure>
+    <rerunFailure message="boom again" type="AssertionError">trace</rerunFailure>
+  </testcase>
+  <testcase name="fine" classname="com.shop.CartTest" time="0.01"/>
+</testsuite>
