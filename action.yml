@@ -1,0 +1,39 @@
+name: Flakewatch
+description: Finds flaky tests by reading the reports your CI already makes
+author: Muhammad Imran
+branding:
+  icon: activity
+  color: green
+inputs:
+  reports:
+    description: JUnit XML or Playwright JSON files, one path or glob per line
+    required: true
+  keep:
+    description: How many runs to remember
+    default: "300"
+  html:
+    description: Write the full report to this file
+    default: ""
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache/restore@v6
+      with:
+        path: .flakewatch
+        key: flakewatch-${{ github.workflow }}-${{ github.job }}-${{ github.run_id }}-${{ github.run_attempt }}
+        restore-keys: flakewatch-${{ github.workflow }}-${{ github.job }}-
+    - shell: bash
+      # Inputs go through the environment, so a report path can never run as a command.
+      env:
+        REPORTS: ${{ inputs.reports }}
+        KEEP: ${{ inputs.keep }}
+        HTML: ${{ inputs.html }}
+        CLI: ${{ github.action_path }}/dist/flakewatch.js
+      run: |
+        mapfile -t reports < <(printf '%s\n' "$REPORTS" | sed '/^[[:space:]]*$/d')
+        node "$CLI" add "${reports[@]}" --keep "$KEEP"
+        node "$CLI" report --summary ${HTML:+--html "$HTML"}
+    - uses: actions/cache/save@v6
+      with:
+        path: .flakewatch
+        key: flakewatch-${{ github.workflow }}-${{ github.job }}-${{ github.run_id }}-${{ github.run_attempt }}
